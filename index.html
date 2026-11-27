@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pramod Giri | Web Developer</title>
+  <meta name="description" content="Portfolio of Pramod Giri: MinoMart Japan online shop and PRAMOD AI assistant.">
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --bs-body-font-family: "Zen Kaku Gothic New", system-ui, sans-serif;
+      --bs-body-color: #12233d;
+      --bs-body-bg: #ffffff;
+      --bs-link-color: #174B8B;
+      --red: #D92736;
+      --navy: #174B8B;
+      --ink: #12233d;
+      --paper: #f6f8fb;
+    }
+    h1, h2, h3, .navbar-brand { font-family: "Shippori Mincho", serif; color: var(--ink); }
+    html { scroll-padding-top: 72px; scroll-behavior: smooth; }
+    .navbar { background: rgba(255,255,255,.92); backdrop-filter: blur(6px); border-bottom: 1px solid #e3e8ef; }
+    .navbar-brand { font-weight: 800; }
+    .nav-link { color: var(--ink); }
+    .nav-link:hover { color: var(--red); }
+
+    .hero { position: relative; overflow: hidden; padding: 7rem 0 6rem; }
+    .sun {
+      position: absolute; right: -8vw; top: 50%; transform: translateY(-50%);
+      width: min(56vw, 560px); aspect-ratio: 1; border-radius: 50%;
+      background: var(--red);
+    }
+    .hero .container { position: relative; }
+    .hero h1 { font-size: clamp(2.6rem, 8vw, 5rem); font-weight: 800; line-height: 1.05; }
+    .hero .jp { font-family: "Shippori Mincho", serif; font-size: 1.25rem; color: var(--navy); }
+    .hero p.lead { max-width: 34ch; }
+    .btn-red { background: var(--red); border-color: var(--red); color: #fff; }
+    .btn-red:hover { background: #b81e2b; border-color: #b81e2b; color: #fff; }
+    .btn-navy-outline { border-color: var(--navy); color: var(--navy); }
+    .btn-navy-outline:hover { background: var(--navy); color: #fff; }
+
+    section.block { padding: 4.5rem 0; }
+    section.alt { background: var(--paper); }
+    h2 { font-weight: 800; font-size: clamp(1.7rem, 4vw, 2.3rem); margin-bottom: 1.5rem; }
+
+    .skill { display: inline-block; border: 1px solid var(--navy); color: var(--navy);
+      border-radius: 999px; padding: .3rem .9rem; margin: 0 .4rem .6rem 0; font-weight: 500; }
+
+    .project { border: 0; border-left: 6px solid var(--navy); border-radius: 0; background: #fff; }
+    .project.red { border-left-color: var(--red); }
+    .project h3 { font-size: 1.5rem; font-weight: 800; }
+    .project .stack { color: #4a5b75; font-size: .95rem; }
+
+    footer { background: var(--ink); color: #dbe3ef; padding: 2rem 0; }
+    footer a { color: #fff; }
+    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-md fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#top">Pramod Giri</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="sun" aria-hidden="true"></div>
+  <div class="container">
+    <p class="jp mb-2">プラモド・ギリ</p>
+    <h1>Pramod Giri</h1>
+    <p class="lead mt-3">I build web apps in Japan: an online shop and an AI assistant.</p>
+    <div class="d-flex flex-wrap gap-2 mt-4">
+      <a class="btn btn-red btn-lg" href="#projects">See my projects</a>
+      <a class="btn btn-navy-outline btn-lg bg-white" href="#contact">Contact me</a>
+    </div>
+  </div>
+</header>
+
+<section class="block alt" id="about">
+  <div class="container">
+    <h2>About</h2>
+    <div class="row">
+      <div class="col-lg-7">
+        <p>I am a web developer living in Japan. I run <strong>MinoMart Japan</strong>, an online shop for everyday items in English, Japanese and Nepali, and I built <strong>PRAMOD AI</strong>, a personal AI assistant.</p>
+        <p class="mb-0">I keep learning by building real projects and publishing them on GitHub.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="skills">
+  <div class="container">
+    <h2>Skills</h2>
+    <div>
+      <span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span>
+      <span class="skill">TypeScript</span><span class="skill">React</span><span class="skill">Next.js</span>
+      <span class="skill">Node.js</span><span class="skill">Express</span><span class="skill">Bootstrap</span>
+      <span class="skill">Gemini API</span><span class="skill">GitHub</span>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="projects">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <article class="card project red h-100 p-4">
+          <h3>MinoMart Japan</h3>
+          <p>An online shop for people in Japan. Customers open a category and see its items with prices. Available in English, Japanese and Nepali.</p>
+          <p class="stack">Next.js, React, TypeScript</p>
+          <div class="mt-auto d-flex flex-wrap gap-2">
+            <a class="btn btn-red" href="https://trytohackme-boop.github.io/minomart-japan/" target="_blank" rel="noopener">Open site</a>
+            <a class="btn btn-navy-outline" href="https://github.com/Trytohackme-boop/minomart-japan" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </article>
+      </div>
+      <div class="col-lg-6">
+        <article class="card project h-100 p-4">
+          <h3>PRAMOD AI</h3>
+          <p>A personal AI assistant with a dark, mobile-friendly chat screen. The API key stays on the server in an environment variable.</p>
+          <p class="stack">Node.js, Express, HTML, CSS, JavaScript, Gemini API</p>
+          <div class="mt-auto d-flex flex-wrap gap-2">
+            <!-- Replace # with your Render link, for example https://pramod-ai.onrender.com -->
+            <a class="btn btn-red" href="#" target="_blank" rel="noopener">Open app</a>
+            <a class="btn btn-navy-outline" href="https://github.com/Trytohackme-boop/Pramod-ai" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <p>Email me about work, internships or projects.</p>
+    <a class="btn btn-red btn-lg" href="mailto:pramodgiri763@gmail.com">pramodgiri763@gmail.com</a>
+    <a class="btn btn-navy-outline btn-lg ms-2" href="https://github.com/Trytohackme-boop" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container d-flex flex-wrap justify-content-between gap-2">
+    <span>&copy; 2026 Pramod Giri</span>
+    <span>Made with <a href="https://getbootstrap.com/" target="_blank" rel="noopener">Bootstrap</a></span>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
